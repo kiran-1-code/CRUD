@@ -1,0 +1,39 @@
+
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+<h2>Add New Student</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Student Name:</label><br>
+    <input type="text" name="name" required>
+    <br><br>
+
+    <label>Register Number:</label><br>
+    <input type="text" name="register_number" required>
+    <br><br>
+
+    <label>Department:</label><br>
+    <input type="text" name="department" required>
+    <br><br>
+
+    <label>Year:</label><br>
+    <input type="number" name="year" min="1" required>
+    <br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="text" name="phone_number" required>
+    <br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date" name="date_of_birth" required>
+    <br><br>
+
+    <button type="submit">Save Student</button>
+
+</form>
+
+{% endblock %}
